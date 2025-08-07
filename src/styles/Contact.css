@@ -1,35 +1,58 @@
 .contact-page {
-    background-color: #000000;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  .contact-box {
-    text-align: center;
-    padding: 3rem;
-    border-radius: 20px;
-    background: rgba(255, 255, 255, 0.95);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-    font-family: 'CSBeyond', sans-serif;
-  }
-  
-  .social-icons {
-    margin-top: 2rem;
-    display: flex;
-    justify-content: center;
-    gap: 2rem;
-  }
-  
-  .social-icons a {
-    font-size: 2.4rem;
-    color: #000;
-    transition: transform 0.2s, color 0.3s;
-  }
-  
-  .social-icons a:hover {
-    transform: scale(1.2);
-    color: #0077b5; /* A subtle blue hover color */
-  }
+  background-color: #000000;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-box {
+  text-align: center;
+  padding: 4rem;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  font-family: 'CSBeyond', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.social-icons a {
+  font-size: 3.5rem;
+  color: #000;
+  transition: transform 0.3s ease, color 0.3s ease;
+  padding: 1rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.social-icons a:nth-child(1):hover {
+  color: #333; /* GitHub */
+}
+
+.social-icons a:nth-child(2):hover {
+  color: #0077b5; /* LinkedIn */
+}
+
+.social-icons a:nth-child(3):hover {
+  color: #1da1f2; /* Twitter */
+}
   

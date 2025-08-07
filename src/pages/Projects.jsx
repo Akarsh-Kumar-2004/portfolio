@@ -8,7 +8,7 @@ function Projects() {
   return (
     <div className="projects-wrapper">
       <div className="projects-container">
-        {items.slice(0, 8).map((item, index) => (
+        {items.map((item, index) => (
           <div
             key={index}
             className={`project-slide ${activeIndex === index ? 'active' : ''}`}

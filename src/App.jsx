@@ -46,8 +46,8 @@ function App() {
             onMouseLeave={handleMouseLeave}
             style={{ '--default-x': '50%', '--default-y': '50%' }}
           >
-            <span className="kanji-layer">プラヤッシュ</span>
-            <span className="english-layer">PRAYASH’S</span>
+            <span className="kanji-layer">アカーシュ</span>
+            <span className="english-layer">AKARSH'S</span>
           </div>
 
           <div
